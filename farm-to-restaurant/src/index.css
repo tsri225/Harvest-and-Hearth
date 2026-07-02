@@ -1,0 +1,471 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0; padding: 0;
+  background: #f9f9f9;
+  color: #98e39a;
+}
+body, html {
+  background: #f6fcf7;
+  font-family: 'Inter', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f4f5f7;
+  font-family: 'Amazon Ember', Arial, sans-serif;
+  margin: 0;
+}
+
+/* Top Navbar */
+.top-navbar {
+  width: 100%;
+  background: #14683e;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 68px;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar-brand span {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #0cb657;
+  letter-spacing: 2px;
+  font-family: 'Amazon Ember', Arial, sans-serif;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 46px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.navbar-links li {
+  font-size: 1.13rem;
+  color: white;
+  cursor: pointer;
+  padding: 22px 0 18px 0;
+  font-weight: 600;
+  position: relative;
+  transition: color 0.18s;
+}
+
+.navbar-links li.active,
+.navbar-links li:hover {
+  color: #8ee0ab;
+}
+
+.navbar-links li.active::after,
+.navbar-links li:hover::after {
+  content: '';
+  display: block;
+  height: 3px;
+  margin-top: 3px;
+  background-color: #aedeb5;
+  width: 100%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+
+/* Dashboard Layout */
+.dashboard-main {
+  padding: 45px 0;
+  min-height: 93vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f4f5f7;
+}
+
+/* Dashboard Header */
+.dashboard-header {
+  font-size: 2rem;
+  color: #23713e;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.dashboard-header .error {
+  color: #e53935;
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+/* Add Produce Form Card */
+.add-produce {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.add-produce form {
+  background: #fff;
+  border-radius: 10px;
+  padding: 32px 28px 26px 28px;
+  box-shadow: 0 2px 25px rgba(44, 62, 80, 0.13);
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  min-width: 380px;
+  margin: 16px 0;
+}
+
+.add-produce input[type="text"],
+.add-produce input[type="number"],
+.add-produce input[type="file"],
+.add-produce input[type="email"],
+.add-produce input[type="password"],
+.add-produce textarea {
+  font-size: 1.08rem;
+  padding: 10px 12px;
+  border-radius: 7px;
+  border: 1.5px solid #d6d6d6;
+  background: #f7fafc;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.add-produce input[type="text"]:focus,
+.add-produce input[type="number"]:focus,
+.add-produce textarea:focus {
+  border-color: #0cb657;
+}
+
+/* Add Button */
+.add-produce button[type="submit"] {
+  background-color: #0cb657;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 6px;
+  padding: 13px 0;
+  font-size: 1.07rem;
+  transition: background 0.2s;
+  box-shadow: 0 1px 8px rgba(12,182,87,0.13);
+}
+
+.add-produce button[type="submit"]:hover {
+  background-color: #ff9900;
+  color: #222;
+}
+
+/* Products Grid */
+.product-grid {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 900px;
+}
+
+.product-card {
+  background: #fff;
+  border: 1.7px solid #e0e0e0;
+  border-radius: 7px;
+  padding: 14px 14px 10px;
+  box-shadow: 0 1px 10px rgba(44, 62, 80, 0.14);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-card img {
+  height: 132px;
+  width: 100%;
+  object-fit: contain;
+  background: #fafafa;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.product-card .price {
+  color: #ff9900;
+  font-weight: 700;
+  font-size: 1.09rem;
+  margin-top: 5px;
+}
+
+.product-card h4 {
+  margin: 2px 0 6px 0;
+  font-size: 1.04rem;
+  color: #23713e;
+  font-weight: 700;
+}
+
+/* Orders */
+.orders ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.order-item {
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 1px 6px rgba(44, 62, 80, 0.09);
+  padding: 14px 15px;
+  margin-bottom: 13px;
+  font-size: 1.01rem;
+}
+.order-item {
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 1px 6px rgba(44, 62, 80, 0.09);
+  padding: 10px 18px 10px 12px;
+  margin-bottom: 15px;
+  font-size: 1.03rem;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: box-shadow 0.16s;
+}
+
+.order-item:hover {
+  box-shadow: 0 2px 18px rgba(44, 62, 80, 0.17);
+}
+
+.order-product-img {
+  width: 58px;
+  height: 58px;
+  border-radius: 7px;
+  object-fit: cover;
+  border: 1.7px solid #ececec;
+  background: #f9f9f9;
+}
+
+.order-product-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.order-product-details strong {
+  color: #23713e;
+  font-size: 1.07rem;
+  font-weight: 700;
+}
+
+.order-secondary {
+  color: #555;
+  font-size: 0.97rem;
+  margin-left: 2px;
+  margin-top: 1px;
+}
+
+.status {
+  font-weight: bold;
+  margin-left: 7px;
+  text-transform: capitalize;
+}
+.status.pending {
+  color: #ff9900;
+}
+.status.accepted {
+  color: #007185;
+}
+.status.delivered {
+  color: #0cb657;
+}
+
+/* Order actions for farmer */
+.order-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.order-actions button {
+  background: #232f3e;
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 4px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 0.97rem;
+  transition: background 0.18s;
+}
+
+.order-actions button:hover {
+  background: #ff9900;
+  color: #232f3e;
+}
+
+.order-actions button {
+  margin-right: 10px;
+  background: #232f3e;
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 4px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 0.97rem;
+  transition: background 0.18s;
+}
+.order-actions button:hover {
+  background: #ff9900;
+  color: #232f3e;
+}
+
+.status {
+  font-weight: bold;
+  margin-left: 5px;
+  text-transform: capitalize;
+}
+.status.pending {
+  color: #ff9900;
+}
+.status.accepted {
+  color: #007185;
+}
+.status.delivered {
+  color: #0cb657;
+}
+
+@media (max-width: 900px) {
+  .dashboard-main {
+    padding: 18px 1vw;
+  }
+  .add-produce form {
+    min-width: 95vw;
+    padding: 18px 6vw;
+  }
+}
+
+
+/* Learn Cards */
+.modules-grid {
+  display: flex;
+  gap: 28px;
+  margin-top: 15px;
+}
+.module-card {
+  background: #fff;
+  border-radius: 21px;
+  padding: 38px 32px;
+  width: 340px;
+  box-shadow: 0 2px 13px rgba(39, 102, 52, 0.10);
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.module-icon {
+  font-size: 32px;
+  margin-bottom: 3px;
+}
+h2, h3 {
+  color: #2E8B57;
+  text-align: center;
+}
+/* SIGN IN MODAL */
+.signin-modal {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 32px rgba(44,141,44,0.22);
+  width: 410px;
+  margin: 80px auto;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.signin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+button {
+  background-color: #2E8B57;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  cursor: pointer;
+  margin: 5px 0;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #3CB371;
+}
+
+input, select {
+  padding: 8px;
+  margin: 5px 0;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+form {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 0 5px #ccc;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.produce-item {
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 0 3px #ddd;
+}
+
+.produce-item img {
+  width: 100px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-right: 15px;
+  border: 1px solid #ccc;
+}
+
+.orders-list li {
+  margin-bottom: 8px;
+}
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.logout-btn {
+  float: right;
+  background: #cc2a2a;
+}
+
+.logout-btn:hover {
+  background: #e03c3c;
+}
